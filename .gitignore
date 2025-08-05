@@ -1,0 +1,7 @@
+# Archivos y carpetas que no quiero subir a GitHub
+node_modules/
+vendor/
+.env
+*.log
+.DS_Store
+*.sqlite
